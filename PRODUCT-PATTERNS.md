@@ -217,7 +217,7 @@ Configurações avançadas (watermark, resolução, codec) ficam em "Configuraç
 - Logo CluOS centralizada.
 - Frase curta abaixo do logo (opcional): "Acesse o painel CluOS".
 - Formulário: e-mail + senha + "Entrar" (primary).
-- Authelia SSO quando aplicável — o redirecionamento é transparente.
+- Telas da equipe: o Cloudflare Access faz o login antes do app; esta tela é só para produto com login próprio.
 - Erro: inline abaixo do formulário, não modal. "E-mail ou senha incorretos."
 - Link "Esqueci minha senha" — discreto, ghost, abaixo do botão.
 - Sem marketing, sem banners, sem excesso de links.
@@ -336,7 +336,7 @@ Configurações avançadas (watermark, resolução, codec) ficam em "Configuraç
 ```
 [ Bloco: Dados pessoais ]
   Nome completo
-  E-mail (não editável se vinculado ao Authelia)
+  E-mail (não editável se vier do Cloudflare Access)
   Cargo
 
 [ Bloco: Preferências ]
