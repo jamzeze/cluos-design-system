@@ -15,7 +15,7 @@ ecosystem largely autonomously through Claude Code and Codex.
 
 - Rafael — operator, admin, the one making frontend design decisions.
 - Isabel and a small number of other named users — operators/viewers inside
-  `suporte`'s Authelia-gated access.
+  `suporte`'s access, gated by Cloudflare Access.
 - No general public-facing consumer surface exists yet inside the reference
   used for design work (`suporte` admin). Marketing/landing surfaces usam o
   registro público do `cluos-v2` (segunda passada; primeira página
@@ -28,7 +28,7 @@ ecosystem largely autonomously through Claude Code and Codex.
 2. **Operate** — supervised (L2) actions: restart service, silence alert,
    open runbook.
 3. **Grant access** — invite users, assign per-product roles, manage
-   expiration, all backed by Authelia.
+   expiration, all backed by the Cloudflare Access policy.
 4. **Report** — executive/consulting-facing summaries (hospital consulting
    engagements are a real line of business); números de destaque podem usar a
    fonte de destaque, uma por composição.

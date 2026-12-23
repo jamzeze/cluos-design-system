@@ -22,7 +22,7 @@ this refactor.
 |---|---|---|
 | Dashboard denso | Operação / Visão geral | health across `b3, crm, sci, loteca, did, medframe, aeo` |
 | Detalhe de serviço | Produtos / crm | incident timeline, endpoints, supervised (L2) actions |
-| Formulário | Acessos / Convidar | role-gated invite flow backed by Authelia |
+| Formulário | Acessos / Convidar | role-gated invite flow backed by the Cloudflare Access policy |
 
 ## Other product repos (local copies of tokens, not live package consumers)
 

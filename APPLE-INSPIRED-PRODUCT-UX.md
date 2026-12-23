@@ -334,7 +334,7 @@ O usuário deve sempre sentir que está no controle, mesmo quando o sistema oper
 
 ### Login
 - Logo + frase curta + formulário.
-- Authelia quando aplicável — transparente para o usuário.
+- Telas da equipe: o Cloudflare Access faz o login antes do app; não desenhar outra tela para isso.
 - Erro claro: "E-mail ou senha incorretos. Tente novamente."
 - Sem excesso de links, banners ou opções na tela de login.
 
