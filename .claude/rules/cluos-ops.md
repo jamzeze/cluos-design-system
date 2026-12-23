@@ -26,7 +26,8 @@ Carregada só quando um arquivo acima é lido. Fonte:
   produção) segue a autorização permanente e a lista de evidências do
   `AGENTS.md` raiz do workspace §Standing Operational Authorization: classificação,
   host/repo/path exato, pré-checagem, rollback que sobrevive à ação,
-  pós-checagem e audit log.
+  pós-checagem e audit log. Cloudflare Access e túnel ficam fora dessa
+  autorização: só mudam a pedido explícito do Rafael.
 - Gates humanos: `cluos-harness/canonical/26-autonomous-ops-policy.md`
   §Human-Only Gates. Migração destrutiva, `DROP`, `TRUNCATE` e `DELETE` sem
   `WHERE` são gate 3; o hook `guard_irreversible.py` os bloqueia.
