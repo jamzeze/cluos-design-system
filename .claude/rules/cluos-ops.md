@@ -33,7 +33,10 @@ Carregada só quando um arquivo acima é lido. Fonte:
   `WHERE` são gate 3; o hook `guard_irreversible.py` os bloqueia.
 - Hosts e limites: `cluos-harness/canonical/20-multi-host-topology.md` e
   `cluos-harness/registry/hosts.yaml`. KVM4 nunca possui DNS, Caddy,
-  Cloudflare Access ou edge público; `suporte` é o único dono do edge.
+  Cloudflare Access ou edge público.
+- Não há edge compartilhado: cada produto tem o próprio Caddy e o próprio túnel;
+  Caddyfile, exemplo de túnel e rotas ficam no repositório do produto. O
+  repositório `suporte` está arquivado: não enviar pedido de rota para lá.
 - Login da equipe: Cloudflare Access, conforme
   `cluos-harness/canonical/30-identity-and-access-policy.md`. A política de cada
   app é uma lista fechada de e-mails; o túnel exige o token (`access.required`);
